@@ -1,0 +1,37 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "products": {
+    "backpack": {
+      "name": "Sauce Labs Backpack",
+      "price": "$29.99",
+      "id": "add-to-cart-sauce-labs-backpack"
+    },
+    "bikeLight": {
+      "name": "Sauce Labs Bike Light",
+      "price": "$9.99",
+      "id": "add-to-cart-sauce-labs-bike-light"
+    }
+  },
+  "userInfo": {
+    "firstName": "Test",
+    "lastName": "User",
+    "zipCode": "12345"
+  }} {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "products": {
+    "backpack": {
+      "name": "Sauce Labs Backpack",
+      "id": "add-to-cart-sauce-labs-backpack"
+    }
+  },
+  "userInfo": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "zipCode": "12345"
+  }
+}
